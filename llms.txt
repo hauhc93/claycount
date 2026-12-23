@@ -1,0 +1,16 @@
+# Clay Count: Preschool Math
+
+> Clay Count is a math game for children aged 3–5 on iPhone and iPad. A clay hedgehog teaches counting, adding, comparing, shapes and patterns in short spoken lessons. No ads, no tracking.
+
+Clay Count is an iPhone and iPad app by Hau Ha Cong. Local names: Bé Nặn Số (Vietnamese), ねんどでかぞえよう (Japanese), 黏土数数 (Chinese), 점토 숫자놀이 (Korean).
+
+- App Store: https://apps.apple.com/app/id6836623294
+- Website, support and privacy policy: https://hauhc93.github.io/claycount/
+
+## Facts
+- What is Clay Count? Clay Count is a preschool math game for iPhone and iPad. Spike the clay hedgehog and his soft 3D clay toys help children understand numbers by touching, counting and talking out loud, in lessons of 3 to 5 minutes.
+- What age is Clay Count for? Clay Count is made for children aged 3 to 5, in preschool and kindergarten. No reading is needed because every line is spoken, and the buttons are big enough for little hands.
+- What does Clay Count teach? Six worlds: counting from 1 to 10, adding and taking away, comparing more and fewer, shapes, patterns, and Little Olympiad logic puzzles with practice tests. After each lesson a home mission turns screen time into real-world counting.
+- Is Clay Count free? The first lessons of every world are free, including a trial of every Little Olympiad topic. Premium unlocks every lesson and all practice tests, as a yearly plan with a free first week or a one-time lifetime purchase.
+- Does Clay Count show ads or collect data? No. Clay Count has no ads, no accounts and no tracking, and it works offline. Purchases and links are behind a grown-ups question.
+- Which languages does Clay Count support? English, Vietnamese, Japanese, Chinese and Korean, each with spoken lessons and toys from that culture.
